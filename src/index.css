@@ -1,0 +1,1200 @@
+
+/* =====================================
+   BLOGSPHERE - JET BLACK THEME
+   COLORS:
+   Jet Black: #0A0A0A
+   Cerulean Blue: #007BA7
+   Neon Rose: #FF6EC7
+===================================== */
+
+:root {
+  --black: #0A0A0A;
+  --blue: #007BA7;
+  --rose: #FF6EC7;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--black);
+  color: var(--blue);
+  font-family: 'Segoe UI', Arial, sans-serif;
+  overflow-x: hidden;
+}
+
+button,
+input,
+textarea {
+  font-family: inherit;
+}
+
+button {
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+a {
+  color: var(--rose);
+  text-decoration: none;
+}
+
+::selection {
+  background: var(--rose);
+  color: var(--black);
+}
+
+/* =====================================
+   NAVBAR
+===================================== */
+
+.navbar {
+  width: 100%;
+  min-height: 85px;
+  padding: 18px 7%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 25px;
+  background: var(--black);
+  border-bottom: 2px solid var(--blue);
+  position: relative;
+  z-index: 10;
+}
+
+.blog-home .navbar {
+  position: sticky;
+  top: 0;
+}
+
+.logo {
+  font-size: 30px;
+  font-weight: 800;
+  letter-spacing: -1px;
+  color: var(--blue);
+}
+
+.logo span,
+.blog-footer h2 span {
+  color: var(--rose);
+}
+
+.nav-buttons {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.nav-buttons button {
+  padding: 11px 23px;
+  border: 2px solid var(--blue);
+  border-radius: 8px;
+  background: var(--black);
+  color: var(--blue);
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.nav-buttons button:hover {
+  background: var(--blue);
+  color: var(--black);
+  transform: translateY(-3px);
+}
+
+.register-btn-home {
+  border-color: var(--rose) !important;
+  color: var(--rose) !important;
+}
+
+.register-btn-home:hover {
+  background: var(--rose) !important;
+  color: var(--black) !important;
+}
+
+.logout-btn {
+  border-color: var(--rose) !important;
+  color: var(--rose) !important;
+}
+
+.logout-btn:hover {
+  background: var(--rose) !important;
+  color: var(--black) !important;
+}
+
+/* =====================================
+   SEARCH BAR
+===================================== */
+
+.search-box {
+  display: flex;
+  align-items: center;
+  width: 330px;
+  border: 2px solid var(--blue);
+  border-radius: 10px;
+  overflow: hidden;
+  background: var(--black);
+}
+
+.search-box input {
+  width: 100%;
+  padding: 12px;
+  border: none;
+  outline: none;
+  background: var(--black);
+  color: var(--rose);
+  font-size: 14px;
+}
+
+.search-box input::placeholder {
+  color: var(--blue);
+}
+
+.search-box input:focus {
+  box-shadow: inset 0 0 10px var(--blue);
+}
+
+.search-box button {
+  height: 100%;
+  padding: 12px 18px;
+  border: none;
+  background: var(--blue);
+  color: var(--black);
+  font-weight: 800;
+}
+
+.search-box button:hover {
+  background: var(--rose);
+}
+
+/* =====================================
+   HERO SECTION
+===================================== */
+
+.hero-section {
+  min-height: 570px;
+  padding: 100px 9%;
+  display: flex;
+  align-items: center;
+  position: relative;
+  overflow: hidden;
+  background: var(--black);
+  border-bottom: 2px solid var(--blue);
+}
+
+.hero-section::after {
+  content: "";
+  position: absolute;
+  width: 350px;
+  height: 350px;
+  right: 8%;
+  top: 18%;
+  border: 3px solid var(--rose);
+  border-radius: 50%;
+  box-shadow:
+    0 0 25px var(--blue),
+    inset 0 0 25px var(--rose);
+  opacity: 0.5;
+}
+
+.hero-content {
+  max-width: 750px;
+  position: relative;
+  z-index: 2;
+}
+
+.hero-tag {
+  display: inline-block;
+  padding: 10px 20px;
+  border: 1px solid var(--rose);
+  border-radius: 30px;
+  color: var(--rose);
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 3px;
+  margin-bottom: 28px;
+}
+
+.hero-content h1 {
+  color: var(--blue);
+  font-size: clamp(42px, 6vw, 75px);
+  font-weight: 900;
+  line-height: 1.15;
+  margin-bottom: 25px;
+}
+
+.hero-content h1 span {
+  color: var(--rose);
+}
+
+.hero-content p {
+  max-width: 550px;
+  color: var(--blue);
+  font-size: 18px;
+  line-height: 1.9;
+  margin-bottom: 32px;
+}
+
+.hero-btn {
+  padding: 16px 30px;
+  border: 2px solid var(--rose);
+  border-radius: 8px;
+  background: var(--rose);
+  color: var(--black);
+  font-size: 15px;
+  font-weight: 800;
+}
+
+.hero-btn:hover {
+  background: var(--black);
+  color: var(--rose);
+  transform: translateY(-5px);
+  box-shadow: 0 0 20px var(--rose);
+}
+
+/* =====================================
+   CREATE BLOG SECTION
+===================================== */
+
+.create-blog-section {
+  padding: 75px 8%;
+  background: var(--black);
+}
+
+.create-blog {
+  max-width: 850px;
+  margin: auto;
+  padding: 45px;
+  border: 2px solid var(--blue);
+  border-radius: 18px;
+  background: var(--black);
+  box-shadow: 0 0 20px var(--blue);
+}
+
+.create-heading {
+  text-align: center;
+  margin-bottom: 35px;
+}
+
+.create-heading span {
+  color: var(--rose);
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 3px;
+}
+
+.create-heading h2 {
+  color: var(--blue);
+  font-size: 35px;
+  margin: 15px 0;
+}
+
+.create-heading p {
+  color: var(--rose);
+  font-size: 15px;
+}
+
+.create-blog form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.create-blog form input,
+.create-blog form textarea {
+  width: 100%;
+  padding: 16px;
+  border: 2px solid var(--blue);
+  border-radius: 9px;
+  outline: none;
+  background: var(--black);
+  color: var(--rose);
+  font-size: 15px;
+}
+
+.create-blog form input::placeholder,
+.create-blog form textarea::placeholder {
+  color: var(--blue);
+}
+
+.create-blog form input:focus,
+.create-blog form textarea:focus {
+  border-color: var(--rose);
+  box-shadow: 0 0 12px var(--rose);
+}
+
+.create-blog form textarea {
+  min-height: 170px;
+  resize: vertical;
+}
+
+.publish-btn {
+  padding: 15px 25px;
+  border: 2px solid var(--blue);
+  border-radius: 9px;
+  background: var(--blue);
+  color: var(--black);
+  font-size: 15px;
+  font-weight: 800;
+}
+
+.publish-btn:hover {
+  background: var(--black);
+  color: var(--rose);
+  border-color: var(--rose);
+  transform: translateY(-3px);
+}
+
+/* =====================================
+   BLOG SECTION
+===================================== */
+
+.blogs-section {
+  padding: 80px 8%;
+  background: var(--black);
+}
+
+.blogs-heading {
+  display: flex;
+  align-items: end;
+  justify-content: space-between;
+  gap: 30px;
+  margin-bottom: 45px;
+}
+
+.blogs-heading span {
+  color: var(--rose);
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 3px;
+}
+
+.blogs-heading h2 {
+  color: var(--blue);
+  font-size: 40px;
+  margin-top: 12px;
+}
+
+.blogs-heading p {
+  max-width: 350px;
+  color: var(--rose);
+  font-size: 15px;
+  line-height: 1.8;
+}
+
+.blog-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 28px;
+}
+
+/* =====================================
+   BLOG CARDS
+===================================== */
+
+.blog-card {
+  min-width: 0;
+  padding: 30px;
+  border: 2px solid var(--blue);
+  border-radius: 15px;
+  background: var(--black);
+  display: flex;
+  flex-direction: column;
+  transition: 0.35s ease;
+  position: relative;
+}
+
+.blog-card:hover {
+  transform: translateY(-10px);
+  border-color: var(--rose);
+  box-shadow: 0 0 22px var(--blue);
+}
+
+.blog-card-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-bottom: 20px;
+  border-bottom: 1px solid var(--blue);
+}
+
+.blog-card-top span:first-child {
+  color: var(--rose);
+  font-size: 11px;
+  font-weight: 900;
+  letter-spacing: 2px;
+}
+
+.blog-card-top span:last-child {
+  color: var(--blue);
+  font-size: 15px;
+  font-weight: 800;
+}
+
+.blog-card h3 {
+  color: var(--rose);
+  font-size: 23px;
+  margin: 25px 0 15px;
+  overflow-wrap: anywhere;
+}
+
+.blog-card p {
+  color: var(--blue);
+  font-size: 15px;
+  line-height: 1.8;
+  margin-bottom: 22px;
+  overflow-wrap: anywhere;
+}
+
+.blog-card-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: auto;
+  padding-top: 20px;
+  border-top: 1px solid var(--blue);
+}
+
+.blog-card-footer span {
+  color: var(--rose);
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+/* =====================================
+   READ MORE BUTTON
+===================================== */
+
+.read-more-btn {
+  align-self: flex-start;
+  padding: 10px 18px;
+  margin-bottom: 20px;
+  border: 1px solid var(--rose);
+  border-radius: 7px;
+  background: var(--black);
+  color: var(--rose);
+  font-weight: 700;
+}
+
+.read-more-btn:hover {
+  background: var(--rose);
+  color: var(--black);
+}
+
+/* =====================================
+   EDIT AND DELETE BUTTONS
+===================================== */
+
+.blog-actions {
+  display: flex;
+  gap: 12px;
+  margin: 15px 0 20px;
+}
+
+.edit-btn,
+.delete-btn {
+  flex: 1;
+  padding: 11px 15px;
+  border: 2px solid var(--blue);
+  border-radius: 7px;
+  background: var(--black);
+  color: var(--blue);
+  font-weight: 800;
+}
+
+.edit-btn:hover {
+  background: var(--blue);
+  color: var(--black);
+}
+
+.delete-btn {
+  border-color: var(--rose);
+  color: var(--rose);
+}
+
+.delete-btn:hover {
+  background: var(--rose);
+  color: var(--black);
+}
+
+/* =====================================
+   NO BLOGS
+===================================== */
+
+.no-blogs {
+  grid-column: 1 / -1;
+  padding: 65px 25px;
+  text-align: center;
+  border: 2px dashed var(--blue);
+  border-radius: 15px;
+}
+
+.no-blogs h3 {
+  color: var(--rose);
+  font-size: 25px;
+  margin-bottom: 15px;
+}
+
+.no-blogs p {
+  color: var(--blue);
+  font-size: 15px;
+  margin-bottom: 20px;
+}
+
+/* =====================================
+   FOOTER
+===================================== */
+
+.blog-footer {
+  padding: 55px 8%;
+  text-align: center;
+  background: var(--black);
+  border-top: 2px solid var(--blue);
+}
+
+.blog-footer h2 {
+  color: var(--blue);
+  font-size: 32px;
+  margin-bottom: 15px;
+}
+
+.blog-footer p {
+  color: var(--rose);
+  margin-bottom: 20px;
+}
+
+.blog-footer small {
+  color: var(--blue);
+  font-size: 12px;
+}
+
+/* =====================================
+   REGISTER PAGE
+===================================== */
+
+.register-container,
+.login-container {
+  min-height: 100vh;
+  padding: 50px 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: var(--black);
+}
+
+.register-card,
+.login-card {
+  width: 100%;
+  max-width: 520px;
+  padding: 45px;
+  border: 2px solid var(--blue);
+  border-radius: 18px;
+  background: var(--black);
+  box-shadow: 0 0 25px var(--blue);
+}
+
+.register-header,
+.login-header {
+  text-align: center;
+  margin-bottom: 35px;
+}
+
+.register-header h1,
+.login-header h1 {
+  color: var(--rose);
+  font-size: 38px;
+  font-weight: 900;
+  margin-bottom: 25px;
+}
+
+.register-header h2,
+.login-header h2 {
+  color: var(--blue);
+  font-size: 28px;
+  margin-bottom: 12px;
+}
+
+.register-header p,
+.login-header p {
+  color: var(--rose);
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+/* =====================================
+   FORM GROUPS
+===================================== */
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-bottom: 22px;
+}
+
+.form-group label {
+  color: var(--blue);
+  font-size: 14px;
+  font-weight: 800;
+}
+
+.form-group input,
+.form-group textarea {
+  width: 100%;
+  padding: 14px;
+  border: 2px solid var(--blue);
+  border-radius: 8px;
+  outline: none;
+  background: var(--black);
+  color: var(--rose);
+  font-size: 14px;
+}
+
+.form-group input::placeholder,
+.form-group textarea::placeholder {
+  color: var(--blue);
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+  border-color: var(--rose);
+  box-shadow: 0 0 12px var(--rose);
+}
+
+.form-group textarea {
+  min-height: 100px;
+  resize: vertical;
+}
+
+/* =====================================
+   ERROR MESSAGE
+===================================== */
+
+.error-message {
+  padding: 12px;
+  margin: 15px 0;
+  border: 1px solid var(--rose);
+  border-radius: 8px;
+  background: var(--black);
+  color: var(--rose);
+  font-size: 13px;
+  font-weight: 700;
+}
+
+/* =====================================
+   REGISTER BUTTON
+===================================== */
+
+.register-btn,
+.login-btn {
+  width: 100%;
+  padding: 15px;
+  border: 2px solid var(--rose);
+  border-radius: 9px;
+  background: var(--rose);
+  color: var(--black);
+  font-size: 16px;
+  font-weight: 900;
+}
+
+.register-btn:hover,
+.login-btn:hover {
+  background: var(--black);
+  color: var(--rose);
+  transform: translateY(-3px);
+  box-shadow: 0 0 15px var(--rose);
+}
+
+.login-btn:disabled {
+  cursor: not-allowed;
+  opacity: 0.5;
+}
+
+.login-link,
+.register-link {
+  margin-top: 25px;
+  text-align: center;
+  color: var(--blue);
+  font-size: 14px;
+}
+
+.login-link a,
+.register-link a {
+  color: var(--rose);
+  font-weight: 800;
+}
+
+.login-link a:hover,
+.register-link a:hover {
+  text-decoration: underline;
+}
+
+/* =====================================
+   SHOW PASSWORD
+===================================== */
+
+.login-card .show-password {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 12px;
+  color: var(--rose);
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.login-card .show-password input {
+  width: 16px;
+  height: 16px;
+  accent-color: var(--rose);
+}
+
+/* =====================================
+   PROFILE PAGE
+===================================== */
+
+.profile-page {
+  min-height: 100vh;
+  background: var(--black);
+}
+
+.profile-header {
+  padding: 65px 20px;
+  text-align: center;
+  background: var(--black);
+  border-bottom: 2px solid var(--blue);
+}
+
+.profile-avatar {
+  width: 100px;
+  height: 100px;
+  margin: 0 auto 22px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 3px solid var(--rose);
+  border-radius: 50%;
+  background: var(--blue);
+  color: var(--black);
+  font-size: 45px;
+  font-weight: 900;
+  box-shadow: 0 0 20px var(--rose);
+}
+
+.profile-header h1 {
+  color: var(--rose);
+  font-size: 35px;
+  margin-bottom: 12px;
+}
+
+.profile-header p {
+  color: var(--blue);
+  font-size: 15px;
+}
+
+.profile-stats {
+  display: inline-block;
+  margin-top: 30px;
+  padding: 20px 40px;
+  border: 2px solid var(--blue);
+  border-radius: 12px;
+}
+
+.profile-stats h3 {
+  color: var(--rose);
+  font-size: 35px;
+}
+
+.profile-stats span {
+  color: var(--blue);
+  font-size: 13px;
+  font-weight: 700;
+}
+
+/* =====================================
+   PROFILE EDIT SECTION
+===================================== */
+
+.profile-edit-section {
+  max-width: 850px;
+  margin: 55px auto;
+  padding: 35px;
+  border: 2px solid var(--rose);
+  border-radius: 15px;
+  background: var(--black);
+  box-shadow: 0 0 15px var(--rose);
+}
+
+.profile-edit-section h2 {
+  color: var(--rose);
+  font-size: 28px;
+  margin-bottom: 25px;
+}
+
+.profile-edit-section form {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.profile-edit-section input,
+.profile-edit-section textarea {
+  width: 100%;
+  padding: 15px;
+  border: 2px solid var(--blue);
+  border-radius: 8px;
+  outline: none;
+  background: var(--black);
+  color: var(--rose);
+  font-size: 15px;
+}
+
+.profile-edit-section input:focus,
+.profile-edit-section textarea:focus {
+  border-color: var(--rose);
+  box-shadow: 0 0 10px var(--rose);
+}
+
+.profile-edit-section textarea {
+  min-height: 150px;
+  resize: vertical;
+}
+
+.cancel-btn {
+  padding: 13px;
+  border: 2px solid var(--rose);
+  border-radius: 8px;
+  background: var(--black);
+  color: var(--rose);
+  font-weight: 800;
+}
+
+.cancel-btn:hover {
+  background: var(--rose);
+  color: var(--black);
+}
+
+/* =====================================
+   BLOG DETAILS PAGE
+===================================== */
+
+.blog-details-page {
+  min-height: 100vh;
+  padding: 70px 8%;
+  background: var(--black);
+}
+
+.back-btn {
+  padding: 13px 22px;
+  border: 2px solid var(--blue);
+  border-radius: 8px;
+  background: var(--black);
+  color: var(--blue);
+  font-size: 14px;
+  font-weight: 800;
+  margin-bottom: 35px;
+}
+
+.back-btn:hover {
+  background: var(--blue);
+  color: var(--black);
+}
+
+.blog-details-card {
+  max-width: 950px;
+  margin: auto;
+  padding: 55px;
+  border: 2px solid var(--blue);
+  border-radius: 18px;
+  background: var(--black);
+  box-shadow: 0 0 22px var(--blue);
+}
+
+.blog-details-card span {
+  color: var(--rose);
+  font-size: 12px;
+  font-weight: 900;
+  letter-spacing: 3px;
+}
+
+.blog-details-card h1 {
+  color: var(--blue);
+  font-size: clamp(30px, 5vw, 48px);
+  margin: 25px 0;
+  overflow-wrap: anywhere;
+}
+
+.blog-details-card p {
+  color: var(--rose);
+  font-size: 17px;
+  line-height: 2;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+/* =====================================
+   THEME TOGGLE
+===================================== */
+
+.theme-toggle {
+  position: fixed;
+  bottom: 25px;
+  right: 25px;
+  z-index: 100;
+  padding: 13px 20px;
+  border: 2px solid var(--rose);
+  border-radius: 30px;
+  background: var(--black);
+  color: var(--rose);
+  font-size: 13px;
+  font-weight: 800;
+  box-shadow: 0 0 12px var(--rose);
+}
+
+.theme-toggle:hover {
+  background: var(--rose);
+  color: var(--black);
+  transform: translateY(-4px);
+}
+
+/* =====================================
+   DARK MODE
+===================================== */
+
+body.dark-mode {
+  background: var(--black);
+  color: var(--blue);
+}
+
+.dark-mode .blog-home {
+  background: var(--black);
+}
+
+.dark-mode .navbar {
+  background: var(--black);
+}
+
+/* =====================================
+   RESPONSIVE DESIGN
+===================================== */
+
+@media (max-width: 1000px) {
+
+  .blog-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .hero-section::after {
+    right: -100px;
+  }
+
+  .blogs-heading {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+}
+
+@media (max-width: 700px) {
+
+  .navbar {
+    flex-wrap: wrap;
+    justify-content: center;
+    padding: 20px;
+  }
+
+  .logo {
+    width: 100%;
+    text-align: center;
+  }
+
+  .search-box {
+    width: 100%;
+    max-width: 400px;
+  }
+
+  .nav-buttons {
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+
+  .hero-section {
+    min-height: 480px;
+    padding: 75px 7%;
+  }
+
+  .hero-section::after {
+    width: 180px;
+    height: 180px;
+    right: -90px;
+    top: 10%;
+  }
+
+  .hero-content h1 {
+    font-size: 43px;
+  }
+
+  .hero-content p {
+    font-size: 15px;
+  }
+
+  .create-blog-section,
+  .blogs-section {
+    padding: 55px 6%;
+  }
+
+  .create-blog {
+    padding: 25px;
+  }
+
+  .blogs-heading h2 {
+    font-size: 32px;
+  }
+
+  .blog-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .register-card,
+  .login-card {
+    padding: 30px 22px;
+  }
+
+  .profile-edit-section {
+    margin: 35px 15px;
+    padding: 25px;
+  }
+
+  .blog-details-page {
+    padding: 45px 5%;
+  }
+
+  .blog-details-card {
+    padding: 28px;
+  }
+
+}
+
+@media (max-width: 400px) {
+
+  .hero-content h1 {
+    font-size: 35px;
+  }
+
+  .nav-buttons button {
+    padding: 10px 14px;
+  }
+
+  .create-heading h2 {
+    font-size: 28px;
+  }
+
+  .blog-card {
+    padding: 22px;
+  }
+
+  .theme-toggle {
+    right: 12px;
+    bottom: 12px;
+    padding: 10px 14px;
+  }
+
+}
+
+/* WHITE TEXT COLOR */
+
+body {
+  color: #FFFFFF;
+}
+
+p,
+label,
+.blog-card p,
+.hero-content p,
+.blogs-heading p,
+.blog-footer p,
+.register-header p,
+.login-header p,
+.profile-header p,
+.blog-details-card p,
+.create-heading p {
+  color: #FFFFFF;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  color: #FFFFFF;
+}
+
+input,
+textarea {
+  color: #FFFFFF;
+}
+
+input::placeholder,
+textarea::placeholder {
+  color: #FFFFFF;
+}
+
+/* Keep Neon Rose for highlights */
+.hero-content h1 span,
+.logo span,
+.blog-footer h2 span,
+.blog-card h3 {
+  color: #FF6EC7;
+}
+
+/* Keep Cerulean Blue for borders */
+.blog-card,
+.create-blog,
+.register-card,
+.login-card {
+  border-color: #007BA7;
+}
+
+/* CATEGORY DROPDOWNS */
+
+.create-blog select,
+.category-filter select {
+    width: 100%;
+    padding: 15px;
+    border: 2px solid #007BA7;
+    border-radius: 9px;
+    outline: none;
+    background: #0A0A0A;
+    color: #FFFFFF;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+.create-blog select:focus,
+.category-filter select:focus {
+    border-color: #FF6EC7;
+    box-shadow: 0 0 10px #FF6EC7;
+}
+
+.create-blog select option,
+.category-filter select option {
+    background: #0A0A0A;
+    color: #FFFFFF;
+}
+
+.category-filter {
+    width: 250px;
+    margin-bottom: 30px;
+}
+
+.category-filter select:hover {
+    border-color: #FF6EC7;
+}
